@@ -1,0 +1,33 @@
+ion-button {
+  --background: #723ae3;
+  --color: white;
+  --border-radius: 12px;
+  
+}
+ion-button {
+  --background: #723ae3;
+  --color: white;
+  --border-radius: 12px;
+  --button-align: center;
+}
+
+.contenedor-img {
+  display: flex;
+  justify-content: flex-start; /* Manda el contenido a la izquierda */
+  padding: 10px;
+}
+
+.contenedor-img ion-img {
+  width: 50px; /* tamaño de la imagen */
+}
+
+.escaneo-container{
+  display: flex;
+  align-items: center; /* centra verticalmente */
+  gap: 10px; /* espacio entre imagen y botón */
+  padding: 10px;
+}
+
+.escaneo-container ion-img{
+  width: 40px; /* tamaño de la imagen */
+}
