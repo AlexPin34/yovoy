@@ -1,53 +1,49 @@
-/* Título del header */
-ion-title{
-  text-align: center;
-  font-weight: bold;
-  font-size: 40px;
-}
-
-/* Avatar en la esquina derecha */
-ion-avatar{
-  position: center;
-  right: 10px;
-  width: 40px;
-  height: 40px;
+/* Fondo de la pantalla */
+ion-content{
+  --background: #420468;
 }
 
 /* Logo */
 ion-img{
-  width: 120px;
-  margin-left: auto;
-  margin-right: auto;
   display: block;
+  margin: 30px auto;
+  width: 160px;
+  height: auto;
 }
 
-/* Espacio entre los campos */
+/* Lista */
+ion-list{
+  background: transparent;
+}
+
+/* Campos de entrada */
 ion-item{
-  margin-top: 12px;
-  --border-radius: 10px;
+  margin: 10px 20px;
+  border-radius: 10px;
+  --background: #4e1495;
+  --padding-start: 10px;
 }
 
 /* Inputs */
 ion-input{
   font-size: 16px;
-  padding: 5px;
 }
 
-/* Botón */
+/* Botones centrados */
+.ion-text-center{
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+/* Botones */
 ion-button{
-  margin-top: 25px;
-  width: 200px;
+  width: 80%;
   height: 45px;
   font-size: 16px;
 }
 
-/* Centrar botón */
-.ion-text-center{
-  text-align: center;
+/* Avatar del header */
+ion-avatar{
+  margin-right: 10px;
 }
-
-ion-toolbar {
-  --background: #4a90e2 !important;
-  --color: white !important;
-}
-

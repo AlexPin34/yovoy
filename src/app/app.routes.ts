@@ -21,6 +21,10 @@ export const routes: Routes = [
     path: 'recarga',
     loadComponent: () => import('./recarga/recarga.component').then((m) => m.RecargaComponent),
   },
+   {
+    path: 'usuario',
+    loadComponent: () => import('./usuario/usuario.component').then((m) => m.UsuarioComponent),
+  },
   {
     path: '',
     redirectTo: 'home',

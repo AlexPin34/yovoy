@@ -1,48 +1,49 @@
-/* Estilo del título del header */
-ion-title{
-  text-align: center;
-  font-weight: bold;
-  font-size: 50px;
-}
-
-/* Avatar en el header */
-ion-avatar{
-  position: absolute;
-  right: 50px;
-  width: 40px;
-  height: 100px;
-}
-
-/* Contenedor general */
+/* Fondo de la pantalla */
 ion-content{
-  --padding-start: 15px;
-  --padding-end: 15px;
+  --background: #420468;
 }
 
-/* Imagen del logo */
+/* Logo */
 ion-img{
-  width: 120px;
-  margin-left: auto;
-  margin-right: auto;
   display: block;
+  margin: 30px auto;
+  width: 160px;
+  height: auto;
 }
 
-/* Item donde está el input y la imagen */
+/* Lista */
+ion-list{
+  background: transparent;
+}
+
+/* Campos de entrada */
 ion-item{
-  margin-top: 10px;
+  margin: 10px 20px;
+  border-radius: 10px;
+  --background: #4e1495;
+  --padding-start: 10px;
 }
 
-/* Título SALDO SEGURO */
-h1{
-  text-align: center;
-  font-size: 24px;
-  font-weight: bold;
-  margin-top: 20px;
-  margin-bottom: 10px;
-}
-
-/* Input del saldo */
+/* Inputs */
 ion-input{
-  font-size: 18px;
-  text-align: center;
+  font-size: 16px;
+}
+
+/* Botones centrados */
+.ion-text-center{
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+/* Botones */
+ion-button{
+  width: 80%;
+  height: 45px;
+  font-size: 16px;
+}
+
+/* Avatar del header */
+ion-avatar{
+  margin-right: 10px;
 }
